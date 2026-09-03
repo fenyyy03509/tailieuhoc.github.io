@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tailieuhoc — Learn C++</title>
+  <meta name="description" content="tailieuhoc is a growing collection of study materials for learning C++ from the ground up.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2300599c'/%3E%3Ctext x='32' y='44' font-size='26' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='white'%3EC%2B%2B%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1c2733;
+      --muted: #5b6b7b;
+      --accent: #00599c;
+      --accent-soft: #e8f1f9;
+      --border: #dde5ec;
+      --code-bg: #f4f7fa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10161d;
+        --fg: #e6edf3;
+        --muted: #9db0c0;
+        --accent: #6cb2ff;
+        --accent-soft: #16283a;
+        --border: #26323e;
+        --code-bg: #18202a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--fg);
+      background: var(--bg);
+    }
+    .container { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 0 0 0.25rem 0;
+      z-index: 10;
+    }
+    .skip-link:focus { left: 0; color: #fff; }
+
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 0;
+    }
+    .site-name {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .site-name .tagline { color: var(--muted); font-weight: 400; }
+
+    main { padding: 2.5rem 0 3rem; }
+
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+    .lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 1.5rem; }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .button {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 0.4rem;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+    }
+    .button:hover { filter: brightness(1.08); }
+    .button.secondary {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+    ol.steps { padding-left: 1.4rem; margin: 0; }
+    ol.steps li { margin-bottom: 0.9rem; }
+
+    pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 0.4rem;
+      padding: 0.9rem 1rem;
+      overflow-x: auto;
+      font-size: 0.92rem;
+      margin: 0.4rem 0 0;
+    }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    ul.topics {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+      gap: 0.6rem;
+    }
+    ul.topics li {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 0.4rem;
+      padding: 0.6rem 0.85rem;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 0 2rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-name">tailieuhoc <span class="tagline">— study materials for C++</span></p>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section aria-labelledby="intro-title">
+      <h1 id="intro-title">Learn C++</h1>
+      <p class="lead">
+        A growing collection of notes, examples, and exercises for learning C++ from the
+        ground up — written to be read in order or dipped into as a reference.
+      </p>
+      <div class="actions">
+        <a class="button" href="#topics">Browse topics</a>
+        <a class="button secondary" href="#getting-started">Getting started</a>
+      </div>
+    </section>
+
+    <section id="getting-started" aria-labelledby="getting-started-title">
+      <h2 id="getting-started-title">Getting started</h2>
+      <ol class="steps">
+        <li>
+          <strong>Install a compiler.</strong> On Windows use MSYS2 or Visual Studio; on macOS and
+          Linux a recent <code>g++</code> or <code>clang++</code> is usually one command away.
+        </li>
+        <li>
+          <strong>Write your first program</strong> in a file named <code>hello.cpp</code>:
+<pre><code>#include &lt;iostream&gt;
+
+int main() {
+    std::cout &lt;&lt; "Hello, C++!\n";
+    return 0;
+}</code></pre>
+          Compile it with <code>g++ hello.cpp -o hello</code> and run <code>./hello</code>.
+        </li>
+        <li>
+          <strong>Work through the topics below</strong> at your own pace. Each topic builds on
+          the previous ones.
+        </li>
+      </ol>
+    </section>
+
+    <section id="topics" aria-labelledby="topics-title">
+      <h2 id="topics-title">Topics</h2>
+      <ul class="topics">
+        <li>Variables &amp; types</li>
+        <li>Operators &amp; expressions</li>
+        <li>Control flow</li>
+        <li>Functions</li>
+        <li>Arrays &amp; strings</li>
+        <li>Pointers &amp; references</li>
+        <li>Structs &amp; classes</li>
+        <li>The standard library</li>
+        <li>Memory management</li>
+        <li>Common pitfalls</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contribute-title">
+      <h2 id="contribute-title">Contribute</h2>
+      <p>
+        This site is open source. If you are studying along, add your own notes and worked
+        examples to the
+        <a href="https://github.com/fenyyy03509/tailieuhoc.github.io">tailieuhoc repository</a> —
+        material improves fastest when learners write it for each other.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>tailieuhoc — learn C++. Content is licensed under the
+        <a href="https://github.com/fenyyy03509/tailieuhoc.github.io/blob/main/LICENSE">MIT License</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
